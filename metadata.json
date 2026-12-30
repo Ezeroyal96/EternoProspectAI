@@ -1,0 +1,6 @@
+{
+  "name": "Eterno Prospect AI",
+  "description": "AI Sales Intelligence Platform built exclusively for Eterno Tech with Nova AI employee",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

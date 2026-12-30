@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Eterno Prospect AI</string>
+    <string name="ai_chat_title">محادثة الذكاء الاصطناعي</string>
+    <string name="ai_chat_subtitle">اطرح الأسئلة، واحصل على الإجراءات</string>
+    <string name="chat_input_placeholder">اسأل نوفا عن العملاء المحتملين أو التسلسل أو المهام</string>
+    <string name="refresh">تحديث</string>
+    <string name="today_focus">التركيز اليومي</string>
+</resources>

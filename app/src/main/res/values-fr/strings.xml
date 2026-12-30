@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Eterno Prospect AI</string>
+    <string name="ai_chat_title">Chat IA</string>
+    <string name="ai_chat_subtitle">Posez des questions, obtenez des actions</string>
+    <string name="chat_input_placeholder">Demandez à Nova des informations sur les prospects, le pipeline ou les tâches</string>
+    <string name="refresh">Actualiser</string>
+    <string name="today_focus">Focus du jour</string>
+</resources>

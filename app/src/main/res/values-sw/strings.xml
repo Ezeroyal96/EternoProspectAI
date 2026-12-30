@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Eterno Prospect AI</string>
+    <string name="ai_chat_title">AI Chat</string>
+    <string name="ai_chat_subtitle">Uliza maswali, upate hatua</string>
+    <string name="chat_input_placeholder">Uliza Nova kuhusu prospects, pipeline, au kazi</string>
+    <string name="refresh">Onyesha upya</string>
+    <string name="today_focus">Lengo la leo</string>
+</resources>
